@@ -29,10 +29,10 @@ require("linemode-lsstyle"):setup()
 
 ```toml
 # ~/.config/yazi/keymap.toml
-[mgr]
-prepend_keymap = [
-    { on = [ "m", "l" ], run = "linemode ls_style", desc = "Linemode: ls style" },
-]
+[[mgr.prepend_keymap]]
+on   = [ "m", "l" ]
+run  = "linemode ls_style"
+desc = "Linemode: ls style"
 ```
 
 ## Usage
@@ -53,19 +53,55 @@ The default Yazi sort keybindings (`sm`, `ss`, etc.) reset the linemode as a sid
 
 ```toml
 # ~/.config/yazi/keymap.toml
-[mgr]
-prepend_keymap = [
-    { on = [ ",", "n" ], run = "sort natural --reverse=no",       desc = "Sort naturally" },
-    { on = [ ",", "N" ], run = "sort natural --reverse=yes",      desc = "Sort naturally (reverse)" },
-    { on = [ ",", "m" ], run = "sort mtime --reverse=no",         desc = "Sort by modified time" },
-    { on = [ ",", "M" ], run = "sort mtime --reverse=yes",        desc = "Sort by modified time (reverse)" },
-    { on = [ ",", "b" ], run = "sort btime --reverse=no",         desc = "Sort by birth time" },
-    { on = [ ",", "B" ], run = "sort btime --reverse=yes",        desc = "Sort by birth time (reverse)" },
-    { on = [ ",", "s" ], run = "sort size --reverse=no",          desc = "Sort by size" },
-    { on = [ ",", "S" ], run = "sort size --reverse=yes",         desc = "Sort by size (reverse)" },
-    { on = [ ",", "a" ], run = "sort alphabetical --reverse=no",  desc = "Sort alphabetically" },
-    { on = [ ",", "A" ], run = "sort alphabetical --reverse=yes", desc = "Sort alphabetically (reverse)" },
-]
+[[mgr.prepend_keymap]]
+on   = [ ",", "n" ]
+run  = "sort natural --reverse=no"
+desc = "Sort naturally"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "N" ]
+run  = "sort natural --reverse=yes"
+desc = "Sort naturally (reverse)"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "m" ]
+run  = "sort mtime --reverse=no"
+desc = "Sort by modified time"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "M" ]
+run  = "sort mtime --reverse=yes"
+desc = "Sort by modified time (reverse)"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "b" ]
+run  = "sort btime --reverse=no"
+desc = "Sort by birth time"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "B" ]
+run  = "sort btime --reverse=yes"
+desc = "Sort by birth time (reverse)"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "s" ]
+run  = "sort size --reverse=no"
+desc = "Sort by size"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "S" ]
+run  = "sort size --reverse=yes"
+desc = "Sort by size (reverse)"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "a" ]
+run  = "sort alphabetical --reverse=no"
+desc = "Sort alphabetically"
+
+[[mgr.prepend_keymap]]
+on   = [ ",", "A" ]
+run  = "sort alphabetical --reverse=yes"
+desc = "Sort alphabetically (reverse)"
 ```
 
 ## How it works
